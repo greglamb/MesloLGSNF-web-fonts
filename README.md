@@ -59,6 +59,10 @@ copy(term_.prefs_.exportAsJson());
 - The "Custom CSS (URI)" option doesn't work, so the script sets the CSS as inline text.
 - The old preferences editor (`chrome-untrusted://terminal/html/nassh_preferences_editor.html`) is blank on newer ChromeOS builds.
 
+## What changes in 2.2.0
+
+Upstream 2.2.0 draws ☕ and 18 other emoji in colour that Regular and Bold showed as thin line art, and adds the emoji new in Unicode 18. The family name and stylesheet are unchanged, so existing 2.x setups pick it up automatically once the browser cache expires. See the [upstream notes](https://github.com/greglamb/dotfiles.fonts#what-changes-in-220) for details.
+
 ## What changes in 2.1.0
 
 Upstream 2.1.0 fills gaps Nerd Fonts leaves with Noto symbols and colour emoji; the family name and stylesheet are unchanged, so existing 2.x setups pick it up automatically. Each woff2 file grows to roughly 5 MB, so the first load takes longer. See the [upstream notes](https://github.com/greglamb/dotfiles.fonts#what-changes-in-210) for details.
